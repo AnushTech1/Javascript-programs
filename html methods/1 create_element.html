@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Methods</title>
+</head>
+<body>
+    <h1>CreateElement Mehtod</h1>
+    <h2>Yah method ek parent node me child node create kerta hai.</h2>
+    <div id="parent"></div>
+    <button onclick="add()">Add</button>
+    <script>
+        function add(){
+           let para = document.createElement('p');// ek element <p> ko create ker para me assign kia hai.
+           para.innerHTML = 'This is a child node paragraph.';// <p> yani para me text add kiya hai.
+            document.getElementById('parent').appendChild(para);// appendChild(para) se ise parent me append kia hai.
+        }
+    </script>
+</body>
+<!--
+ output
+ 
+CreateElement Mehtod
+Yah method ek parent node me child node create kerta hai.
+Add -> button 
+
+CreateElement Mehtod
+Yah method ek parent node me child node create kerta hai.
+This is a child node paragraph.
+
+Add -> button 
+ -->
+</html>

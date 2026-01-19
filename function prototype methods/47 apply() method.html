@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Prototype Methods</title>
+</head>
+
+<body>
+    <h1>Function ke Prototype methods</h1>
+    <h2>apply() method</h2>
+    <script>
+        function greet(name, age) {
+            document.write("nameste " + name + "! aapki umer " + age + " hai");
+        }
+        let person = {      //yah person object ko create/use isliye kiya gaya hai taaki greet
+            name: "Rahul",  //function ko ek specific context ke saath call kiya ja sake, 
+            age: 25         //jo ki this keyword ka use karne mein madad karta hai.
+        };
+        let ar = ["rahul", 25]
+        greet.apply(person, ar);
+    </script>
+</body>
+<!-- Function ke Prototype methods
+apply() method
+nameste Rahul! aapki umer 25 hai -->
+
+</html>

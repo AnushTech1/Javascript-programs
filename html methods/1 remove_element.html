@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Methods</title>
+</head>
+<body>
+    <h1>CreateElement Mehtod</h1>
+    <h2>Yah method ek parent node me child node remove kerta hai.</h2>
+    <div id="parent">
+        <p id="p1">This is a child node paragraph.</p>
+    </div>
+    <button onclick="remove()">Remove</button>
+    <script>
+        function remove(){
+           let para = document.getElementById('p1');// ek element <p> ko  ker para me assign kia hai.
+            document.getElementById('parent').removeChild(para);// removeChild(para) se ise parent se remove kerte hai.
+        }
+    </script>
+</body>
+<!--
+ output
+ 
+CreateElement Mehtod
+Yah method ek parent node me child node remove kerta hai.
+This is a child node paragraph.
+
+Remove -> button 
+
+CreateElement Mehtod
+Yah method ek parent node me child node remove kerta hai.
+
+
+Remove-> button 
+ -->
+</html>

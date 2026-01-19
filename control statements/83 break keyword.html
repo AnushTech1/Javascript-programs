@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looping/Iteration statements</title>
+</head>
+
+<body>
+    <h1>Break keyword in For Loop statement</h1>
+    <p id="demo"></p>
+    <script>
+        let a = 0;
+        let t = "";
+        for (; a < 10; a++) {
+            if (a === 3) {
+                continue;
+            }
+            t += "this number " + a + " <br>";
+        }
+
+        document.getElementById('demo').innerHTML = t;
+    </script>
+</body>
+
+</html>

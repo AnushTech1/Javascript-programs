@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascript can change html's content</title>
+</head>
+
+<body>
+<h1 id="main">main heading</h1>
+<button type="button" onclick="document.getElementById('main').innerHTML='new heading'">new change</button>
+</body>
+<!-- 
+main heading
+new change ->button
+
+new heading
+new change ->button
+ -->
+</html>

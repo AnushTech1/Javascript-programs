@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructing assignment</title>
+</head>
+<body>
+    <p style="font-weight: bold;">Destructuring assignment JavaScript mein ek feature hai jo aapko
+        arrays ya objects ke values ko easily variables mein assign karne ki suvidha deta hai. </p>
+    <script>
+        //in object
+        let person = {
+            name: 'john',
+            age: 30
+        };
+        let { name, age } = person;
+        document.write(name + "<br>");
+        //in object
+        const fruits = ['Apple', 'Banana', 'Cherry'];
+        // Destructuring assignment
+        const [firstFruit, secondFruit] = fruits;
+        document.write(firstFruit + "<br>");  // Output: Apple
+        document.write(secondFruit); // Output: Banana
+    </script>
+</body>
+<!-- Destructuring assignment JavaScript mein ek feature hai jo aapko arrays ya objects ke values ko easily
+  variables mein assign karne ki suvidha deta hai.
+
+john
+Apple
+Banana-->
+</html>

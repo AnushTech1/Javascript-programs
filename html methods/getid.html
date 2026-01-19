@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Methods</title>
+</head>
+
+<body onload="p()">
+    <h1>getElementById Method</h1>
+    <p>Definition: Yeh method ek HTML element ko select karta hai jo unique id attribute ke basis pe defined hota hai.
+
+        Use: Specific element ko manipulate karne ke liye jaise content change karna, style add karna, ya koi aur
+        interaction.</p>
+    <p id="p1">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptate at iste, expedita sed sint nisi sunt
+        esse quo, voluptatum sit animi molestias voluptatem. Animi, suscipit beatae distinctio quaerat veritatis
+        eligendi!</p>
+
+    <script>
+        function p() {
+            document.getElementById('p1').innerHTML = ' Hello and by';
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>operators</title>
+</head>
+<body>
+    <h1>logical operators and conditional operator</h1>
+    <h2>Leap year code</h2>
+    <input id="year" placeholder="enter your year" />
+    <button onclick="leapyear()"></button>
+    <p id="result"></p>
+    <script>
+        function leapyear() {
+            let year = document.getElementById('year').value;
+            let result = (year % 4 == 0 || year % 400 == 0) ? 
+            document.write(year, "This is a leap year") :
+                document.write(+year, "This is not leap year")
+        }
+    </script>
+</body>
+<!-- logical operators and conditional operator
+Leap year code
+enter your year -> feild me 2024 enter kerne per
+
+2024 This is a leap year -->
+</html>

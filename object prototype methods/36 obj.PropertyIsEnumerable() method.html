@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object built in methods</title>
+</head>
+<body>
+    <h1>Object property inspection methods</h1>
+    <h2>PropertyIsEnumerable() method</h2>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <script>
+        const obj = {
+            name: 'Alice',
+            age: 25,
+        };
+        document.getElementById('demo').innerHTML = obj.propertyIsEnumerable('name') // Output: true
+        document.getElementById('demo1').innerHTML = obj.propertyIsEnumerable('age');  // Output: true
+        document.getElementById('demo2').innerHTML = obj.propertyIsEnumerable('toString');  // Output: false
+    </script>
+</body>
+<!-- Object property inspection methods
+PropertyIsEnumerable() method
+true
+
+true
+
+false -->
+</html>

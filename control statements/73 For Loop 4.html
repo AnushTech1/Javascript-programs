@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For loop scope</title>
+</head>
+
+<body>
+    <h1>For loop variable/Loop Scope</h1>
+    <h2>In var</h2>
+<!-- var ko redeclare ker skte hai -->
+    <p id="demo"></p>
+
+    <script>
+        var i = 5;
+        for (var i = 0; i < 10; i++) {
+            // end of the looping i value is 10
+        }
+
+        // Here i is 5
+        document.getElementById("demo").innerHTML = i;
+    </script>
+
+</body>
+<!-- 5 -->
+</html>

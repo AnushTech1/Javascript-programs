@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple JavaScript Function</title>
+    <script>
+        function addNumbers(num1, num2) {
+            return num1 + num2;
+        }
+        function displayResult() {   // .value ka istemal input elements se user dwara diya gaya data ko retrieve karne ke liye hota hai. 
+            const num1 = parseInt(document.getElementById('number1').value);// use parseFloat/parseInt because 
+            const num2 = parseInt(document.getElementById('number2').value);//user get input data change in string so 
+            const result = addNumbers(num1, num2);// parseInt change string into int value and parseFloat change in Float value
+            document.getElementById('result').textContent = 'Result: ' + result;
+        }
+    </script>
+</head>
+<body>
+    <h1>Simple Addition</h1>
+    <input type="number" id="number1" placeholder="Enter first number" />
+    <input type="number" id="number2" placeholder="Enter second number" />
+    <button onclick="displayResult()">Add</button>
+    <p id="result"></p>
+</body>
+</html>

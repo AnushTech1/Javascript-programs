@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khana Banane Wala Function</title>
+    <script>
+        
+        function banaokhana() {
+            let sabji = document.getElementById('sabji').value;
+            let masala = document.getElementById('masala').value;
+            const result = khanabanao(sabji, masala);
+            document.getElementById('result').innerHTML = result; 
+        }
+
+
+        function khanabanao(sabji, masala) {
+            let Khana = sabji + ' aur ' + masala; 
+            return `Aaj humne ${Khana} ke saath khana banaya hai!`;
+        }
+    </script>
+</head>
+<body>
+    <h1>Khana Banane Wala Function</h1>
+    <label for="sabji">Sabji:</label>
+    <input type="text" id="sabji" placeholder="Sabji ka naam" />
+    <br>
+    <label for="masala">Masala:</label>
+    <input type="text" id="masala" placeholder="Masala ka naam" />
+    <br>
+    <button onclick="banaokhana()">Banayein</button>
+    <p id="result"></p>
+</body>
+</html>

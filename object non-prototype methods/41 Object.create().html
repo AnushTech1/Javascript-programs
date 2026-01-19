@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Built in Methods</title>
+</head>
+
+<body>
+    <h1>Object creation or clone method with prototype</h1>
+    <h2>Object.create()</h2>
+    <p id="demo"></p>
+    <script>
+        //yah javaScript mein ek new object create karne ke liye use hota hai, 
+        //jo ek existing object ko prototype ke taur par use karta hai.
+        // Ye method inheritance ke liye kaafi useful hai.
+        let car1 = {
+            name: "toyota",
+            color: "blue"
+        };
+        let car2 = Object.create(car1);
+        document.getElementById('demo').innerHTML = car2.name + " " + car2.color;
+    </script>
+</body>
+<!-- Object creation or clone method with prototype
+Object.create()
+toyota blue -->
+
+</html>

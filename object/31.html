@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object use for get data</title>
+</head>
+<body>
+    <h1 style="text-align: center;">
+        Use object(creat objcet with new Object() keyword with method) for get data and display it </h1>
+    
+    <input type="text" id="fname" placeholder="Firstname"/>
+    <input type="text" id="lname" placeholder="lastname"/>
+    <button onclick="clickme()">click me!</button>
+    <p id="demo"></p>
+
+    <script>
+        function clickme(){
+            const name = new Object()
+            name.firstname = document.getElementById('fname').value;
+            name.lastname = document.getElementById('lname').value;
+            let fullname = function(){
+                return name.firstname+" "+name.lastname;
+            }
+            document.getElementById('demo').innerHTML = fullname();
+        }
+      
+    </script>
+</body>
+</html>

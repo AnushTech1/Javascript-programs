@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enqurey Sheet</title>
+</head>
+
+<body>
+    <h1 style="text-align: center;">Use object(creat objcet with literal with method) for get data and display it </h1>
+    <!-- <p> yah two feild se data lete hai or use object ki propertis me store ker dete like variables and then object se data acces ker lete hai</p> -->
+    <center> <input type="text" id="fn" />
+        <input type="text" id="ln" />
+        <button onclick="data()">click me!</button>
+        <p id="demo"></p>
+    </center>
+    <script>
+        function data() {
+            const person = {
+                firstname: document.getElementById("fn").value,
+                lastname: document.getElementById("ln").value,
+                age: 18,
+
+            }
+            const details = function () {
+                return "age " + person.age + " " + person.firstname + " " + person.lastname;
+            }
+
+            document.getElementById("demo").innerHTML = details();
+        }
+    </script>
+</body>
+
+</html>

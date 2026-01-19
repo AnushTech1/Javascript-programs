@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditional Statements</title>
+</head>
+<body>
+    <h1>Conditional Statements</h1>
+    <h2>JavaScript switch case Statement</h2>
+    <h3>switch case statement minimum cases</h3>
+    <h4>The default Keyword</h4>
+    <p id="demo"></p>
+    <script> // only two case on weekend saturday or sunday
+        let text;
+        switch (new Date().getDay()) {
+            case 6:
+                text = "Today is Saturday";
+                break;
+            case 0:
+                text = "Today is Sunday";
+                break;
+            default:
+                text = "Looking forward to the Weekend";
+        }
+        document.getElementById("demo").innerHTML = text;
+    </script>
+</body>
+<!-- 
+Conditional Statements
+JavaScript switch case Statement
+The default Keyword
+Looking forward to the Weekend -->
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Methods</title>
+</head>
+
+<body>
+    <h1>Array Length Property with for loop</h1>
+    <p id="demo"></p>
+    <script>
+        let fruits = ['banana', 'mango', 'orange', 'graps'];
+        let flen = fruits.length;
+        let text = "<ul>";
+        for (let i = 0; i < flen; i++) {
+            text += "<li>" + fruits[i] + "</li>" + "</ul>";
+        }
+        document.getElementById('demo').innerHTML = text;
+    </script>
+</body>
+
+</html>

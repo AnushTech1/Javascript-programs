@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Templet literals</title>
+</head>
+
+<body>
+    <script>
+        let name;
+        function greet() {
+            name = prompt("please enter your name!");
+            // alert(`welcome ${name}`);// (``) ise backticks kahte hai or 
+                                     // ${} ka use template strings ke liye hota hai. 
+                     //or               // ${} ka use kar variable ko string ke andar directly include kar sakte hain.
+            alert(`welcome `+name);// + ka sign use jab string ya ek or variable ko add kerna ho.
+        } greet();
+        by();
+        function by() {
+            // alert(`Goodby ${name} and take care of you`);
+                             //or
+            alert(`Goodby `+name+` and take care of you`);// double + jab aage or piche do side string ho.
+        }
+    </script>
+</body>
+
+</html>

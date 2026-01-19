@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Methods</title>
+</head>
+<body>
+    <h1>Array unshift() method</h1>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <script>
+        //unshift() method push() method ke saman hai but push() last se element add kerta hai
+        // or unshift() starting se element add kerta hai.
+        const fruits = ['banana','orange','watermelon','grpes','kiwi'];
+        document.getElementById('demo').innerHTML = fruits;
+        document.getElementById('demo1').innerHTML = fruits.unshift("lemon");
+        // yah line elements ka count pass kerega
+        document.getElementById('demo2').innerHTML = fruits;
+    </script>
+</body>
+<!-- 
+Array unshift() method
+banana,orange,watermelon,grpes,kiwi
+
+6        
+
+lemon,banana,orange,watermelon,grpes,kiwi
+ -->
+</html>

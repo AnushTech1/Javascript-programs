@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looping/iteration Statements</title>
+</head>
+<body>
+    <h1>For loop statement</h1>
+    <p> Hum for loop ka first expression customise or optional ker sakte hai</p>
+    <p id="demo"></p>
+    <script>
+        // hum for loop me first expression ko chhod sakte hai but two changes kene honge 
+        let content = "";
+        let a= 100; // sabse pahle intial value ko bahar full define kena hoga
+        for (; a > 10; a--) { // iske baad first expression ka terminator jode rakhana hoga 
+            document.getElementById('demo').innerHTML = content += " the numbers is " + a + "<br>"
+        }
+    </script>
+</body>
+<!-- 
+For loop statement
+
+the numbers is 100
+the numbers is 99
+the numbers is 98
+-----------------
+-----------------
+-----------------
+the numbers is 11 
+-->
+
+</html>

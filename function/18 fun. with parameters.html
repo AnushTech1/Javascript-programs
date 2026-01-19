@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Function with Parameter</title>
+</head>
+<body>
+
+<h2>Greet User</h2>
+<input type="text" id="username" placeholder="Enter your name">
+<button onclick="greetUser( )">Greet</button>
+
+<p id="greetingMessage"></p>
+
+<script>
+    function greetUser(name) {
+        // Function that takes a parameter and displays a greeting message
+        const message = `Hello, ${name}! Welcome to our website.`;
+        document.getElementById('greetingMessage').textContent = message;
+    }
+</script>
+
+</body>
+</html>

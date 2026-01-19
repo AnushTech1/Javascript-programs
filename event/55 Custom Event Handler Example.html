@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Event Handler Example</title>
+</head>
+
+<body>
+    <script>
+        document.addEventListener('myCustomEvent', function (e) {
+            document.write(e.detail.message);
+        });
+
+        const myCustomEvent = new CustomEvent('myCustomEvent', { detail: { message: 'Hello, Custom Event Handler!' } });
+        document.dispatchEvent(myCustomEvent);
+    </script>
+</body>
+<!-- Hello, Custom Event Handler! -->
+
+</html>

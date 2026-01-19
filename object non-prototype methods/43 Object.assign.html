@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object built in methods</title>
+</head>
+<body>
+    <h1>Object properties assignment methods</h1>
+    <h2>Object.assign()</h2>
+    <h3>properties ko overwrite kerna</h3>
+    <p id="demo"></p>
+    <script>
+        const target = { 
+            firstName: "John",
+            lastName: "Doe",
+            age: 50,
+            eyeColor: "blue"
+        };
+        const source = { firstName: "Anne", lastName: "Smith" };
+        const source1 = { age: 1, eyeColor: "black" };
+           // Merging source and source1 into target
+        Object.assign(target, source, source1);
+         // Use target instead of person1
+        let text = Object.entries(target);
+                        //or
+              // Convert entries to a readable string
+              //let text = entries.map(([key, value]) => `${key}: ${value}`).join('<br>');
+         // Display the result
+        document.getElementById("demo").innerHTML = text;
+    </script>
+    <!-- Object properties assignment methods
+Object.assign()
+properties ko overwrite kerna
+firstName,Anne,lastName,Smith,age,1,eyeColor,black -->
+</body>
+
+     
+        
+     
+        
+        
+       
+   
+        
+    
+    

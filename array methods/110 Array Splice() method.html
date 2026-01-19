@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Methods</title>
+</head>
+
+<body>
+    <h1>Array Splice() Method</h1>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <script>
+        const arr1 = ["Banana", "orange", "apple", "mango"];
+        document.getElementById("demo1").innerHTML = arr1;
+        
+        arr1.splice(2, 0, "Lemon", 'kivi');//2 is difine where we starting add new elements
+        document.getElementById("demo2").innerHTML = arr1; //and 0 is a count from which we delent start elements      
+    </script>
+</body>
+<!-- 
+Array Splice() Method
+Banana,orange,apple,mango
+
+Banana,orange,Lemon,kivi,apple,mango
+-->
+</html>

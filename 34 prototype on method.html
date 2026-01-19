@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>JavaScript Objects</h2>
+    <p id="demo"></p>
+    <script>
+        function Person(first, last, age, eye) {
+            this.firstName = first;
+            this.lastName = last;
+            this.age = age;
+            this.eyeColor = eye;
+                      //-> method lagane ka pehla tarika 
+            // this.name = function () { 
+            //         return this.firstName + " " + this.lastName;
+            //     }
+        }
+                      //-> method lagane ka dusra tarika with prototype
+        Person.prototype.name = function () {
+            return this.firstName + " " + this.lastName
+        };
+        const myFather = new Person("John", "Doe", 50, "blue");
+        document.getElementById("demo").innerHTML =
+            "My father is " + myFather.name(); 
+    </script>
+</body>
+<!-- JavaScript Objects
+My father is John Doe -->
+</html>

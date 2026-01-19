@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object built in methods</title>
+</head>
+
+<body>
+    <h1>Object properties assignment methods</h1>
+    <h2>Object.assign()</h2>
+    <p id="demo"></p>
+    <script>
+        //yah ek target object me multiple source objects ki enuremable properties ko copy kerta hai
+        let source = { a: 1 };// source ek variable hai not a keyword
+        let source1 = { b: 2 };// target bhi
+        let target =
+            Object.assign({}, source, source1);// yanha {} target object ko refer kerta hai jo empty hai 
+        let text = Object.entries(target);
+        document.getElementById('demo').innerHTML =
+            text;
+    </script>
+</body>
+<!-- Object properties assignment methods
+Object.assign()
+a,1,b,2 -->
+</html>

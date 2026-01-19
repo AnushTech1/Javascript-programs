@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>call() Method with Parameters</h1>
+    <p style="font-weight: bold;">JavaScript mein call() method ka use kisi function ko ek specific object ke
+     context mein call karne ke liye kiya jaata hai. Aap is method ke saath parameters bhi pass kar sakte hain.</p>
+    <button onclick="introducebt()">Introduce Person</button>
+    <p id="result"></p>
+    <script>
+        function introduce(greeting, stopmark) {// yanha function independent hai
+            return `${greeting}, my name is ${this.name}${stopmark}`;// so use backstick literals
+        }
+        const person = { //create a simple object without method 
+            name: "Alice"
+        };
+        function introducebt() {
+            // Using call() to invoke introduce function with parameters
+            const message = introduce.call(person, "Hello", " !");
+            document.getElementById("result").innerText = message; // Displaying the message in the paragraph
+        };
+    </script>
+</body>
+
+</html>

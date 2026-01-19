@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looping/iteration Statements</title>
+</head>
+
+<body>
+    <h1>For loop statement</h1>
+    <p id="demo"></p>
+    <script>
+        let content = "";
+        let a;
+        for (a = 100; a > 10; a--) {
+            document.getElementById('demo').innerHTML = content += " the numbers is " + a + "<br>"
+        }
+    </script>
+</body>
+<!-- 
+For loop statement
+
+the numbers is 100
+the numbers is 99
+the numbers is 98
+-----------------
+-----------------
+-----------------
+the numbers is 11 
+-->
+
+</html>

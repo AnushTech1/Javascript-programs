@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Use object(creat objcet with objcet constructor) for get data and display it</h1>
+    <input type="text" id="fname" placeholder="Firstname" />
+    <input type="text" id="lname" placeholder="Lastname" />
+    <button onclick="change()">click me!</button><br>
+    <p id="demo"></p>
+    <script>
+        function change() {
+            function human() {
+                this.fname = document.getElementById('fname').value;
+                this.lname = document.getElementById('lname').value;
+            }
+            const name = new human();
+            document.getElementById("demo").innerHTML = name.fname+" "+name.lname;
+
+        }
+    </script>
+</body>
+
+</html>

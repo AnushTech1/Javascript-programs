@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>external javascript example</title>
+    <script>function ne() {
+            document.getElementById('r').innerHTML = 'new text with blue color'
+            document.getElementById('r').style.color = 'blue'
+            document.getElementById('n').style.backgroundColor = 'pink'
+        }</script>
+</head>
+<body id="n">
+    <p id="r">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis qui perferendis quod neque est suscipit
+        dignissimos ea? Magnam ea distinctio quasi deleniti recusandae quidem, non adipisci doloremque, rerum, neque
+        reiciendis.</p>
+    <button onclick="ne()">change </button>
+</body>
+<!-- Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis qui perferendis quod neque est suscipit dignissimos
+ea? Magnam ea distinctio quasi deleniti recusandae quidem, non adipisci doloremque, rerum, neque reiciendis.
+
+change -> button
+button per click kerne ke bad
+new text with blue color
+
+change -> button
+page ka color pink ho gaya hai or text ka color blue -->
+</html>

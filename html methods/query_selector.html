@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html Mehtods</title>
+</head>
+<body>
+    <h1>QuerySelector Method</h1>
+    <h2>Yah mehtod id or class dono ko select ker sakta hai.</h2>
+    <p id="p1" style="color: blue;">Old text with blue color.</p><br>
+    <p class="p2" style="color: blue;">Old text with blue color.</p><br>
+    <button onclick="change()">Change</button>
+<script>
+    function change(){
+        document.querySelector('#p1').style.color = 'red';
+        document.querySelector('#p1').innerHTML = 'New text with red color';
+        document.querySelector('.p2').style.color = 'red';
+        document.querySelector('.p2').innerHTML = 'New text with red color';
+    }
+</script>
+</body>
+<!-- 
+output
+
+QuerySelector Method
+Yah mehtod id or class dono ko select ker sakta hai.
+Old text with blue color.
+
+
+Old text with blue color.
+
+
+Change -> button
+
+QuerySelector Method
+Yah mehtod id or class dono ko select ker sakta hai.
+New text with red color
+
+
+New text with red color
+
+
+Change -> button
+ -->
+</html>

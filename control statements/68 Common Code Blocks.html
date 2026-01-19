@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditional Statements</title>
+</head>
+<body>
+    <h1>Conditional Statements</h1>
+    <h2>JavaScript switch</h2>
+    <h3>Common Code Blocks</h3>
+    <p id="demo"></p>
+    <script>
+        // Sometimes hum chahte hai ki different switch cases ka use but same code to fir yah kerte hai.
+        let text;
+        switch (new Date().getDay()) {
+            case 4:
+            case 5:
+                text = "Soon it is Weekend";
+                break;
+            case 0:
+            case 6:
+                text = "It is Weekend";
+                break;
+            default:
+                text = "Looking forward to the Weekend";
+        }
+        document.getElementById("demo").innerHTML = text;
+    </script>
+</body>
+<!-- 
+Conditional Statements
+JavaScript switch
+Soon it is Weekend -->
+</html>

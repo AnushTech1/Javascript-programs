@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Right-Angled Triangle Star Pattern</h2>
+    <pre id="triangle"></pre>
+
+    <script>
+        let triangle = ""; // Yahan hum ek khaali string rakh rahe hain
+        let rows = 5; // Yahan hum keh rahe hain ki humein 5 rows chahiye hain
+
+        // Yeh loop 1 se lekar 5 tak chalega
+        for (let i = 1; i <= rows; i++) {
+            // Is loop ka kaam hai star add karna
+            for (let j = 1; j <= i; j++) {
+                triangle += "* "; // Har baar ek star add karte hain
+            }
+            triangle += "<br>"; // Jab ek line khatam hoti hai, tab naya line chalu karte hain
+        }
+
+        document.getElementById("triangle").innerHTML = triangle; // Yeh line star pattern ko dikhata hai
+    </script>
+</body>
+
+</html>

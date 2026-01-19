@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>apply() Method Example</title>
+</head>
+<body>
+    <h1>apply() Method Without Parameters</h1>
+    <div id="output"></div>
+    <script>
+        // Ek simple function jo context ke this ko log karega
+        function greet() {
+            return `Hello, my name is ${this.name}!`;
+                            //or
+            // return "Hello, my name is "+this.name+"!";
+        }
+        // Ek object banate hain
+        const person = {
+            name: "Alice"
+        };
+        // apply() method ko bina kisi parameter ke use karte hain
+        const result = greet.apply(person);
+        // Result ko HTML mein dikhate hain
+        document.getElementById('output').innerText = result;
+    </script>
+</body>
+<!-- apply() Method Without Parameters
+Hello, my name is Alice! -->
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Prototype methods</title>
+</head>
+<body>
+    <h1>Function ke Prototype methods</h1>
+    <h2>call() method</h2>
+    <p>This example calls the fullName method of person, using it on person1:</p>
+    <p id="demo"></p>
+    <script>
+        let fullName = function () {// yanha fullname custoem method ko ek object person me property 
+            return this.firstName + " " + this.lastName;//ke roop define kiaa gaya hai
+        }
+        const person1 = {
+            firstName: "John",
+            lastName: "Doe"
+        }
+        const person2 = {
+            firstName: "Mary",
+            lastName: "Doe"
+        }
+        document.getElementById("demo").innerHTML = fullName.call(person2); 
+    </script>
+</body>
+<!-- Function ke Prototype methods
+call() method
+This example calls the fullName method of person, using it on person1:
+
+Mary Doe -->
+</html>

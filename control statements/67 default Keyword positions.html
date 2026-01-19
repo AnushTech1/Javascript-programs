@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditional Statements</title>
+</head>
+
+<body>
+    <h1>Conditional Statements</h1>
+    <h2>JavaScript switch case Statement</h2>
+    <h3>The default Keyword positions</h3>
+    <p id="demo"></p>
+    <script>
+        let text;
+        switch (new Date().getDay()) {
+            default:  // hum default case ki position change ker sakte hai
+                text = "Looking forward to the Weekend"; // but hame two things change kerni hogi
+                break;// default ke baad break keyword use kena hoga and last me se htana hoga 
+            case 6:
+                text = "Today is Saturday";
+                break;
+            case 0:
+                text = "Today is Sunday";
+        }
+        document.getElementById("demo").innerHTML = text;
+    </script>
+</body>
+<!-- 
+Conditional Statements
+JavaScript switch case Statement
+The default Keyword
+Looking forward to the Weekend -->
+
+</html>

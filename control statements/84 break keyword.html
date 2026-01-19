@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looping/Iteration statements</title>
+</head>
+
+<body>
+    <h1>Break keyword in while Loop</h1>
+    <p id="demo"></p>
+    <script>
+        let a = 0;
+        let text = "";
+        while (a < 10) {
+            if (a === 4) {
+                break;
+            }
+            text += "this is a number " + a + "<br>";
+            a++;
+        }
+        document.getElementById("demo").innerHTML = text;
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looping/iteration Statements</title>
+</head>
+<body>
+    <h1>forEach() method for array</h1>
+    <p id="demo"></p>
+    <script>
+        const car = ["maruti suzuki", "honda", "marazoo", 'bugati', "lamborgini", "toyota"];
+        let company = '';
+        car.forEach(car_name);
+        function car_name(value){
+            company +=value +"<br>"
+        }
+        document.getElementById('demo').innerHTML = company;
+    </script>
+</body>
+<!-- 
+forEach() method for array
+maruti suzuki
+honda
+marazoo
+bugati
+lamborgini
+toyota -->
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Type of creating object</title>
+</head>
+
+<body>
+  <h1>object creating with Object Constructors</h1>
+  <!-- object constuctor ek function hi hai jo object ko creat kerta hai. -->
+  <p id="demo"></p>
+  <script>
+    // ek aesa function jo "Person" naam ke objects create karne ke liye istemal hoti hai.
+    function Person(first, last, age, eye) {
+      this.firstName = first;  // this. ka use object ke context ko refer kerne ke liye.
+      this.lastName = last;
+      this.age = age;
+      this.eyeColor = eye;
+    }
+
+    // Create a Person object intance(child) of function object(parent class) person.
+    const myFather = new Person("John", "Doe", 50, "blue");
+    document.getElementById("demo").innerHTML =
+      "My father's age was " + myFather.age + "."; 
+  </script>
+
+</body>
+<!-- object creating with Object Constructors
+My father's age was 50. -->
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looping/iteration Statements</title>
+</head>
+<body>
+    <h1>For loop statement</h1>
+    <p id="demo"></p>
+    <script>
+        // hum first expression ko apne hisab se define ker sate hai
+        let car = ["honda", "maruti", "bulero", "farari", "lamborgny"];//yah array pahle 
+        let i = 0,                                                     //define kiya gaya hai
+            len = car.length,                                          //fir array per method
+            content = "";                                              //ka use kiya gaya hai
+
+        for (; i < len; i++) {
+            document.getElementById('demo').innerHTML = content += car[i] + "<br>"
+        }
+    </script>
+</body>
+<!-- 
+honda
+maruti
+bulero
+farari
+lamborgny -->
+</html>

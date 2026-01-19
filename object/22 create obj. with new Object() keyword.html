@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Types of creating object</title>
+</head>
+
+<body>
+
+    <h1>creating object with use of new Object() keyword</h1>
+    <p id="demo"></p>
+    <script>
+        const car = new Object() //always use captial O and don't use {}  
+/* this.name */ /*ya*/ car.name = "maruti";// car. ka use object ki proerties ko refer kerne ke liy kia jata hai
+/*this.brand*/ /*ya*/ car.brand = "maruti suzuki";//don't use comma use semicolor
+/*this.year*/ /*ya*/  car.year = 2024;
+        //accessing object values
+        document.getElementById("demo").innerHTML =
+             car.name + " " + car.brand + " " + car.year; 
+                            //or
+        // this.name + " " + this.brand + " " + this.year;
+    </script>
+</body>
+<!-- creating object with use of new Object() keyword
+maruti maruti suzuki 2024 -->
+</html>

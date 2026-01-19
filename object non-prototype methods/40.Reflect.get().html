@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Built in methods</title>
+</head>
+<body>
+    <h1>Object property Retrieval Methods</h1>
+    <p> Reflect.get() method JavaScript mein kisi object se property ko access karne ke liye istemal hota hai. 
+        Ye method
+        Object.get() se kuch cheezon mein alag hai, 
+        jese ki ye prototype chain ko bhi consider karta hai. Iska syntax ha
+    </p>
+    <script>
+        const obj = {
+            name: 'Alice',
+            age: 25,
+            // getName: function () {
+            //     return this.name;
+            // }
+        };
+
+        // Reflect.get() ka istemal
+        document.write(Reflect.get(obj, 'name')); // 'Alice'
+        document.write( Reflect.get(obj, 'age')); // 25
+
+        // console.log(name); // Output: Alice
+        // console.log(age); // Output: 25
+
+        // // Getter ke saath istemal
+        // const anotherObj = {
+        //     firstName: 'Bob',
+        //     lastName: 'Smith',
+        //     get fullName() {
+        //         return `${this.firstName} ${this.lastName}`;
+        //     }
+        // };
+
+        // const fullName = Reflect.get(anotherObj, 'fullName'); // 'Bob Smith'
+        // console.log(fullName); // Output: Bob Smith
+
+        // // Receiver parameter ka istemal
+        // const receiver = { firstName: 'Charlie' };
+        // const overriddenFullName = Reflect.get(anotherObj, 'fullName', receiver);
+        // console.log(overriddenFullName); // Output: Charlie Smith
+    </script>
+</body>
+<!-- Object property Retrieval Methods
+Reflect.get() method JavaScript mein kisi object se property ko access karne ke liye istemal hota hai. Ye method Object.get() se kuch cheezon mein alag hai, jese ki ye prototype chain ko bhi consider karta hai. Iska syntax ha
+
+Alice25 -->
+</html>

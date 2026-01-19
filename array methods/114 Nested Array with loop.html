@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+
+<body>
+    <h1>Nested Array with for...in loop</h1>
+    <p id="demo"></p>
+    <script>
+        let text = '';
+        const myjob = {
+            name: 'jhon',
+            age: 16,
+            cars: [
+                {
+                    name: "Ford",
+                    models: ['Fiesha', 'Focus', 'Mastang']
+                }, {
+                    name: "BMW",
+                    models: ["320", 'x3', 'x5']
+                }, {
+                    name: "Fiat",
+                    models: ['500', 'Tanda']
+                }
+            ]
+        }
+        for (let i in myjob.cars) {
+            text += "<h2>" + myjob.cars[i].name + '</h2>';
+            for (let j in myjob.cars[i].models) {
+                text += myjob.cars[i].models[j] + "<br>";
+            }
+        }
+        document.getElementById('demo').innerHTML = text;
+    </script>
+</body>
+<!-- 
+Nested Array with for...in loop
+Ford
+    Fiesha
+    Focus
+    Mastang
+BMW
+    320
+    x3
+    x5
+Fiat
+    500
+    Tanda
+ -->
+</html>

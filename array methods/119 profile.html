@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Making</title>
+    <style>
+        /* General Body Styling */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #333;
+        }
+
+        /* Profile Container Styling */
+        .profile-container {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 300px;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-container:hover {
+            transform: scale(2.05);
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.5;
+            margin: 10px 0;
+        }
+
+        /* Adding Style for the Profile Fields */
+        .profile-info {
+            background-color: #f9f9f9;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+
+        /* Adding some button style */
+        button {
+            padding: 10px 15px;
+            background-color: #3498db;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+
+<body>
+    <script>
+        // Student ki profile ko store karne ke liye ek Assosiative array banaya
+        let studentProfile = {
+            name: "",
+            rollNumber: "",
+            course: "",
+            university: ""
+        };
+
+        // User se input lene ke liye ek function banaya
+        function getUserInput() {
+            studentProfile.name = prompt("Enter your name:");
+            studentProfile.rollNumber = prompt("Enter your roll number:");
+            studentProfile.course = prompt("Enter your course:");
+            studentProfile.university = prompt("Enter your university:");
+        }
+
+        // Student ki profile ko display karne ke liye ek function banaya
+        function displayStudentProfile() {
+            let profileHTML = `
+            <div class="profile-container">
+                <h1>Student Profile</h1>
+                <p>Name: <span class="profile-info">${studentProfile.name}</span></p>
+                <p>Roll Number: <span class="profile-info">${studentProfile.rollNumber}</span></p>
+                <p>Course: <span class="profile-info">${studentProfile.course}</span></p>
+                <p>University: <span class="profile-info">${studentProfile.university}</span></p>
+                <button onclick="startProgram()">Update Profile</button>
+            </div>
+            `;
+            document.body.innerHTML = profileHTML;
+        }
+
+        // Program ko start karne ke liye ek function banaya
+        function startProgram() {
+            getUserInput();
+            displayStudentProfile();
+        }
+
+        // Program ko start kiya
+        startProgram();
+    </script>
+</body>
+
+</html>

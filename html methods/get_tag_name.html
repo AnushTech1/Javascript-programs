@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML methods</title>
+</head>
+<body>
+    <h1>GetElementsByTagName method</h1>
+    <p>Yah method tag name ke base per content ko access kerta hai.</p>
+    <h2>Old text</h2><br>
+    <h2>Old text</h2><br>
+    <h2>Old text</h2><br>
+    <button onclick="change()">Change</button>
+    <script>
+        function change() {
+            let elements = document.getElementsByTagName('h2');
+            for (let i = 0; i < elements.length; i++) {
+                elements[i].innerHTML = "New Text";
+            }
+        }
+    </script>
+</body>
+<!--
+Output
+
+GetElementsByTagName method
+Yah method tag name ke base per content ko access kerta hai.
+
+Old text
+
+Old text
+
+Old text
+
+Change ->button
+
+GetElementsByTagName method
+Yah method tag name ke base per content ko access kerta hai.
+
+New Text
+
+New Text
+
+New Text
+
+Change -> button
+-->
+</html>
